@@ -62,10 +62,19 @@ This Power BI dashboard provides data-driven insights into service requests, mec
 ## 📷 Dashboard Previews
 
 The Screenshots folder contains previews of all four dashboard pages:
-- Executive Dashboard
-- Mechanic Dashboard
-- Request Dashboard
-- Finance Dashboard
+
+### Executive Dashboard
+![Executive Dashboard](executive-dashboard.png)
+
+### Mechanic Dashboard
+![Mechanic Dashboard](mechanic-dashboard.png)
+
+### Request Dashboard
+![Request Dashboard](request-dashboard.png)
+
+### Finance Dashboard
+![Finance Dashboard](finance-dashboard.png)
+
 
 ## 📌 Project Note
 
